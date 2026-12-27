@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Chili Crisp — 3 × 0.75 in</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rye&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    @page { size: 3in 0.75in; margin: 0; }
+    html, body {
+      width: 3in;
+      height: 0.75in;
+      background: #fff;
+    }
+    .label {
+      width: 3in;
+      height: 0.75in;
+      background: #fff;
+      color: #111;
+      padding: 0.035in;
+    }
+    .frame {
+      width: 100%;
+      height: 100%;
+      border: 1.6pt solid #111;
+      outline: 0.6pt solid #111;
+      outline-offset: -3.2pt;
+      display: flex;
+      align-items: center;
+      padding: 0.04in 0.07in 0.035in;
+      gap: 0.06in;
+    }
+    .star {
+      font-family: "Libre Baskerville", "Liberation Serif", serif;
+      font-weight: 700;
+      font-size: 8pt;
+      line-height: 1;
+      flex: 0 0 auto;
+    }
+    .art {
+      height: 0.54in;
+      width: auto;
+      flex: 0 0 auto;
+      display: block;
+    }
+    .copy {
+      flex: 1 1 auto;
+      min-width: 0;
+      text-align: center;
+    }
+    h1 {
+      font-family: "Rye", "Liberation Serif", serif;
+      font-weight: 400;
+      font-size: 13.5pt;
+      line-height: 0.95;
+      letter-spacing: 0.2pt;
+      white-space: nowrap;
+    }
+    .rule {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.05in;
+      margin: 0.025in 0 0.015in;
+    }
+    .rule::before,
+    .rule::after {
+      content: "";
+      width: 0.42in;
+      border-top: 0.7pt solid #111;
+    }
+    .diamond {
+      width: 0.045in;
+      height: 0.045in;
+      border: 0.7pt solid #111;
+      transform: rotate(45deg);
+    }
+    .spicy {
+      font-family: "Libre Baskerville", "Liberation Serif", serif;
+      font-weight: 700;
+      font-size: 8pt;
+      letter-spacing: 1.4pt;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="label">
+    <div class="frame">
+      <span class="star">★</span>
+      <img class="art" src="chili-crisp-horizontal-art.png" alt="" />
+      <div class="copy">
+        <h1>CHILI CRISP</h1>
+        <div class="rule"><span class="diamond"></span></div>
+        <div class="spicy">SPICY!</div>
+      </div>
+      <span class="star">★</span>
+    </div>
+  </div>
+</body>
+</html>
